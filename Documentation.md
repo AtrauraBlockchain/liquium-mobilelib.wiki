@@ -38,7 +38,6 @@ This function sets the delegation of votes for the address of the user.
 
 `txID` - The transaction hash of the Ethereum transaction invoked.
 
-
 # Vote
 
 ```
@@ -103,6 +102,9 @@ This function sets the delegation of votes for the address of the user when he's
 
 `cb` - Callback function.
 
+## Return
+
+`txID` - The transaction hash of the Ethereum transaction invoked.
 
 # Vote as delegate
 
@@ -124,6 +126,10 @@ This function allows the user vote when he's a delegate.
 
 `amounts` - Array of amounts of vote that we want to apply in every one of the selected options. If range voting is not needed amounts should be: `[web3.toWei(1)]`.
 
-`cb` - Callback function
+`cb` - Callback function.
+
+## Return
+
+`txID` - The transaction hash of the Ethereum transaction invoked.
 
 
