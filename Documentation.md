@@ -55,3 +55,4 @@ This function sets the delegation of votes for the address of the user.
 `cb` - Callback function
 
 
+
