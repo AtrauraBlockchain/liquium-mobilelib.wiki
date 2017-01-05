@@ -27,9 +27,12 @@ This function sets the delegation of votes for the address of the user.
 ## Parameters
 
 `organizationAddr` - The Ethereum address of the Organization Smart Contract.
+
 `categoryIds` - Array of integers which represent the ids of every one of the categories in which we want to delegate our vote.
+
 `delegates` - Array of Ethereum addresses of the Delegates Smart Contracts which represent the delegate chosen for every category id.
-`cb` - Callback function
+
+`cb` - Callback function.
 
 # Vote
 
@@ -42,9 +45,13 @@ This function sets the delegation of votes for the address of the user.
 ## Parameters
 
 `organizationAddr` - The Ethereum address of the Organization Smart Contract.
+
 `idPoll`- The id of the poll in which we want to vote.
+
 `ballots` - Array of option ids which represent every one of the options in which we want to vote (for range voting purposes). If range voting is not needed `ballots` can be an array with only one option id.
+
 `amounts` - Array of amounts of vote that we want to apply in every one of the selected options. If range voting is not needed amounts should be: `[web3.toWei(1)]`.
+
 `cb` - Callback function
 
 
