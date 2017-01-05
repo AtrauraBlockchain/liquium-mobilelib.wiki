@@ -34,6 +34,11 @@ This function sets the delegation of votes for the address of the user.
 
 `cb` - Callback function.
 
+## Return
+
+`txID` - The transaction hash of the Ethereum transaction invoked.
+
+
 # Vote
 
 ```
@@ -52,7 +57,11 @@ This function allows the user vote.
 
 `amounts` - Array of amounts of vote that we want to apply in every one of the selected options. If range voting is not needed amounts should be: `[web3.toWei(1)]`.
 
-`cb` - Callback function
+`cb` - Callback function.
+
+## Return
+
+`txID` - The transaction hash of the Ethereum transaction invoked.
 
 # Add delegate
 
@@ -68,7 +77,11 @@ This function adds the user as a delegate.
 
 `name` - The name that the user wants as delegate.
 
-`cb` - Callback function
+`cb` - Callback function.
+
+## Return
+
+`txID` - The transaction hash of the Ethereum transaction invoked.
 
 # Set delegates as delegate
 
@@ -89,6 +102,7 @@ This function sets the delegation of votes for the address of the user when he's
 `delegates` - Array of Ethereum addresses of the Delegates Smart Contracts which represent the delegate chosen for every category id.
 
 `cb` - Callback function.
+
 
 # Vote as delegate
 
